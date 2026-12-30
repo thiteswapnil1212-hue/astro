@@ -1,5 +1,20 @@
 # astro
 
+## 7.5.6
+
+### Patch Changes
+
+- [`08d50a2`](https://github.com/withastro/astro/commit/08d50a29ff9723f6b814a09adb1f26b8a65b158f) Thanks [@astro-author](https://github.com/astro-author)! - Fixes attributes passed to the `<Code />` component, such as `title`, ending a surrounding `<noscript>` or `<iframe>` element early when their value contains its closing tag. `<` is now escaped in these attribute values
+
+- [#19179](https://github.com/withastro/astro/pull/19179) [`418933e`](https://github.com/withastro/astro/commit/418933e3294021fa2e334f4b762abb96d4f11416) Thanks [@astro-factory](https://github.com/apps/astro-factory)! - Fixes a bug where mentioning `import.meta.env` in a comment caused private environment variables to be inlined into the server bundle
+
+- [#19200](https://github.com/withastro/astro/pull/19200) [`662a82a`](https://github.com/withastro/astro/commit/662a82a9516490afefa3f48d6bebd54fa43450c9) Thanks [@astro-factory](https://github.com/apps/astro-factory)! - Fixes a crash in `astro dev` and in adapters such as `@astrojs/vercel` and `@astrojs/netlify` when a `HEAD` request reaches a streaming endpoint that stops its stream on `request.signal`
+
+- [`82a9e9d`](https://github.com/withastro/astro/commit/82a9e9d979b00f204cf552dbe732670bca448eae) Thanks [@astro-author](https://github.com/astro-author)! - Fixes slotted content of UI framework components without a `client:*` directive being altered when it contains text that looks like an `<astro-static-slot>` or `<astro-slot>` tag. Astro now removes only complete slot wrapper tags added by the renderer
+- Updated dependencies [[`08d50a2`](https://github.com/withastro/astro/commit/08d50a29ff9723f6b814a09adb1f26b8a65b158f), [`14f50eb`](https://github.com/withastro/astro/commit/14f50eb120e55244cbcb44abb7b143ef9c60c2e1), [`82a9e9d`](https://github.com/withastro/astro/commit/82a9e9d979b00f204cf552dbe732670bca448eae)]:
+  - @astrojs/internal-helpers@0.14.2
+  - @astrojs/runtime@0.1.8
+
 ## 7.5.5
 
 ### Patch Changes
